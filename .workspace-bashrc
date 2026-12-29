@@ -1,0 +1,9 @@
+if [ -r ~/.bashrc ]; then
+    source ~/.bashrc
+fi
+
+export ANTHROPIC_BASE_URL="https://claude.vocareum.com"
+
+if [ -r /workspace/.env ]; then
+    source /workspace/.env
+fi

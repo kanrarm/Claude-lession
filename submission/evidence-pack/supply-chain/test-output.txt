@@ -1,0 +1,4 @@
+solution student$ .venv/bin/pytest tests/test_readers.py -q
+.............                                                                                                                                         [100%]
+13 passed in 0.03s
+solution student$ 
